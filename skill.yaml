@@ -1,0 +1,5 @@
+name: "pdf-to-markdown"
+title: "PDF to Markdown — Save AI Tokens"
+description: "Convert PDFs to clean Markdown or plain text before sending them to AI, so the AI reads only structured content instead of wasting tokens on fonts, images, layout, and other formatting."
+category: "Work and knowledge"
+include_in_prompt: false
